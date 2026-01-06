@@ -1,0 +1,56 @@
+{
+    "london": {
+        "data": {
+            "city": "London",
+            "temperature": 13.4,
+            "humidity": 87,
+            "description": "overcast clouds"
+        },
+        "timestamp": 1764254355.9086268
+    },
+    "hinganghat": {
+        "data": {
+            "city": "Hingangh\u0101t",
+            "temperature": 27.26,
+            "humidity": 17,
+            "description": "broken clouds"
+        },
+        "timestamp": 1767088979.6489382
+    },
+    "pune": {
+        "data": {
+            "city": "Pune",
+            "temperature": 24.67,
+            "humidity": 44,
+            "description": "scattered clouds"
+        },
+        "timestamp": 1764742646.742976
+    },
+    "mumbai": {
+        "data": {
+            "city": "Mumbai",
+            "temperature": 28.99,
+            "humidity": 61,
+            "description": "haze"
+        },
+        "timestamp": 1764254179.2640371
+    },
+    "nagpur": {
+        "data": {
+            "city": "Nagpur",
+            "temperature": 24.01,
+            "humidity": 41,
+            "description": "haze"
+        },
+        "timestamp": 1764403505.848461
+    },
+    "ramtek": {
+        "data": {
+            "city": "R\u0101mtek",
+            "temperature": 26.97,
+            "humidity": 20,
+            "description": "broken clouds"
+        },
+        "timestamp": 1767089003.3739595
+    }
+}
